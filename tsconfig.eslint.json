@@ -1,0 +1,8 @@
+{
+  "files": [],
+  "references": [
+    //        { "path" : "./packages/backend/tsconfig.eslint.json" },
+    //        { "path" : "./packages/frontend/tsconfig.eslint.json" },
+    //        { "path" : "./packages/mobile/tsconfig.eslint.json" }
+  ]
+}
