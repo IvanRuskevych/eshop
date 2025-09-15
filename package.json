@@ -20,7 +20,7 @@
     "lint:be:warn": "eslint packages/backend/src",
     "lint:fe:warn": "eslint packages/frontend/src",
     "lint:mb:warn": "eslint packages/backend/src packages/frontend/src packages/mobile/src",
-    "lint:fix": "eslint packages/backend/src packages/frontend/src packages/mobile/src --fix",
+    "lint:fix": "eslint packages/backend/src --fix",
     "format": "prettier --write \"packages/{frontend,backend,mobile}/src/**/*.{json,md,mdx,yml,yaml,css,scss,html}\" --ignore-unknown",
     "format:be": "prettier --write \"packages/backend/src/**/*.{json,md,mdx,yml,yaml,css,scss,html}\"",
     "format:fe": "prettier --write \"packages/frontend/src/**/*.{json,md,mdx,yml,yaml,css,scss,html}\""

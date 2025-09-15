@@ -17,6 +17,7 @@
     "skipLibCheck": true, // Skip type checking of declaration files for faster builds
     "isolatedModules": true, // Ensure each file can be transpiled independently
     "resolveJsonModule": true, // Allow importing JSON files
+    "strictBindCallApply": true, // Strict used bind/call/apply
 
     /* 🌐 Module Interop */
     "allowSyntheticDefaultImports": true, // Allows default imports from modules without default export

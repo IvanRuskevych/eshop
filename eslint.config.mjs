@@ -23,7 +23,7 @@ export default tseslint.config([
   // 1. Global ignores
   // ────────────────
   {
-    ignores: ['**/node_modules/**', '**/dist/**', '**/build/**', '**/.idea/**', '**/generated/**'],
+    ignores: ['**/node_modules/**', '**/dist/**', '**/build/**', '**/.idea/**', '**/generated/**', 'eslint.config.mjs'],
   },
 
   // ────────────────
@@ -43,8 +43,8 @@ export default tseslint.config([
         ecmaVersion: 2021,
         sourceType: 'module',
         project: [
+          './packages/backend/tsconfig.eslint.json',
           // './packages/frontend/tsconfig.eslint.json',
-          // './packages/backend/tsconfig.eslint.json',
           // './packages/mobile/tsconfig.eslint.json',
         ],
         tsconfigRootDir: path.resolve(__dirname),
@@ -120,8 +120,10 @@ export default tseslint.config([
     plugins: { security: securityPlugin },
     rules: {
       ...securityPlugin.configs.recommended.rules,
-      '@typescript-eslint/no-var-requires': 'off', // allow require in NestJS configs
+      '@typescript-eslint/no-var-requires': 'off', // allow to require in NestJS configs
       'security/detect-non-literal-fs-filename': 'off', // too strict for NestJS
+      '@typescript-eslint/no-floating-promises': 'off',
+      '@typescript-eslint/no-unsafe-argument': 'warn',
     },
   },
 
